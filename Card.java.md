@@ -1,0 +1,1 @@
+**Card.java** represents the playing card in Hearts. It has 2 parameters: its value and its suit.
