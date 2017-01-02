@@ -1,0 +1,1 @@
+**Hand.java** represents a hand of cards. It also can do operations on the cards.
