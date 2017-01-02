@@ -1,0 +1,1 @@
+**Board.java** represents the playing board. It handles inter-player interactions as well as keeping track of the cards played.
