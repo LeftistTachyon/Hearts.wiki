@@ -1,0 +1,1 @@
+**Algorithms.java** is the class I use to sort cards and also shuffle them.
