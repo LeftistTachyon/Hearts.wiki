@@ -1,0 +1,1 @@
+**CPU.java** represents other people playing against you. The strategy the CPU uses is explained here.
