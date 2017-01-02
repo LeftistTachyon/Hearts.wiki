@@ -1,0 +1,1 @@
+Here, I will explain the strategy I use during Hearts, which is the one I encoded into the CPU.
