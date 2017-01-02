@@ -1,0 +1,1 @@
+**IPlayer.java** is an interface representing _any_ player, including the player and the CPUs. This class is needed since all players are (usually) handled together.
