@@ -1,1 +1,1 @@
-**CPU.java** represents other people playing against you. The strategy the CPU uses is explained here.
+**CPU.java** represents other people playing against you. The strategy the CPU uses is explained [here](https://github.com/LeftistTachyon/Hearts.wiki.git).
