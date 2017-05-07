@@ -28,4 +28,13 @@ _`public static ArrayList<Card> sortedCardsOfSuit(ArrayList<Card> cards, int sui
 This method sorts all of the cards of a certain suit, given by `suit`. It then returns the sorted list.  
   
 _`public static int howManyofSuit(ArrayList<Card> cards, int suit)`_  
-This method finds how many cards of suit `suit` there are in the `ArrayList` `card`. It then returns that number.
+This method finds how many cards of suit `suit` there are in the `ArrayList` `card`. It then returns that number.  
+  
+_`public static void checkIfBS()`_  
+This method checks for duplicate Cards.  
+  
+_`public static ArrayList<IPlayer> bubblePlayersByScore(ArrayList<IPlayer> players)`_  
+This method sorts `IPlayer`s by their score.  
+  
+_`public static int findKey(ArrayList<Card> cards, Card toFind)`_  
+This method looks for the key of a `Card` in an `ArrayList` `cards`.  
